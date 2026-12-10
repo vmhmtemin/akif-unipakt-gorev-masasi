@@ -1,3 +1,10 @@
+# Unipakt Görev Masası (taşındı)
+
+Görev Masası UniPakt Paneli'ne taşındı: https://unipakt.com/panel#gorev-masasi — yalnızca Merkez hesapları.
+Bu repo artık yalnızca eski adresi panele yönlendirir. Eski SQL dosyaları `supabase/` altında arşiv olarak duruyor.
+
+---
+
 # Unipakt Görev Masası
 
 Akif, Mehmet ve Uğur için ortak görev listesi, tamamlanma raporu ve kişi başına yapışkan not. Arayüz GitHub Pages’te, ortak veriler Supabase’te çalışır.
